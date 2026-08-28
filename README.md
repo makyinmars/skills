@@ -6,9 +6,9 @@ Small agent skills for clearer technical work.
 
 ### plain-please
 
-Rewrites the previous response in very simple technical English. It uses
-short sentences, explains necessary terms, and does not assume prior
-knowledge.
+Explains a new topic or rewrites the previous response in very simple
+technical English. It uses short sentences, explains necessary terms, and
+does not assume prior knowledge.
 
 When a visual explanation helps, it uses a small Mermaid diagram to show
 architecture, ownership, dependencies, data flow, runtime flow, or a proposed
@@ -45,7 +45,13 @@ Invoke the skill after a response is difficult to understand:
 @plain-please
 ```
 
-You can also give it a focus:
+You can also ask it to explain something directly:
+
+```text
+@plain-please Explain dependency injection.
+```
+
+Or give it a focus when rewriting:
 
 ```text
 @plain-please Explain the architecture change.

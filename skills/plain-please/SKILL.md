@@ -1,12 +1,16 @@
 ---
 name: plain-please
-description: "Rewrite the last response so it is extremely simple, visual, and easy to understand. Use when the user asks for plain language or invokes plain-please."
+description: "Explain a topic or rewrite the last response so it is extremely simple, visual, and easy to understand. Use when the user asks for a plain explanation or invokes plain-please."
 disable-model-invocation: true
 ---
 
 # Plain Please
 
-Rewrite your last response. Do not require project context.
+If the user gives a topic or question, explain it directly.
+
+If the user does not give a topic or question, rewrite your last response.
+
+Do not require project context.
 
 Use ASD-STE100 Simplified Technical English where practical.
 
